@@ -638,7 +638,7 @@ elif page == "Chat":
     else:
         for msg in st.session_state.messages:
             with st.chat_message(msg["role"], avatar="🧑" if msg["role"] == "user" else "🌿"):
-                st.markdown(f"<p style='color:#1a2e1f !important; margin:0'>{msg['content']}</p>", unsafe_allow_html=True)
+                st.markdown(f"<p style='color:#1a2e1f !important; margin:0; white-space:pre-wrap; word-wrap:break-word'>{msg['content']}</p>", unsafe_allow_html=True)
 
     user_input = st.chat_input("How are you feeling today?")
     if user_input:
